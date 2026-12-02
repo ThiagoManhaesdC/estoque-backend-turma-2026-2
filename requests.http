@@ -1,0 +1,9 @@
+### Criar um produto
+POST http://localhost:3000/products
+Content-Type: application/json
+
+{
+    "barcode": "23235235235",
+    "name": "Arroz Tio João 1kg"
+}
+

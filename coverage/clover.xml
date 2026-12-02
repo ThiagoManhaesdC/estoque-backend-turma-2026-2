@@ -1,36 +1,55 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<coverage generated="1795555383388" clover="3.2.0">
-  <project timestamp="1795555383389" name="All files">
-    <metrics statements="130" coveredstatements="103" conditionals="44" coveredconditionals="38" methods="30" coveredmethods="27" elements="204" coveredelements="168" complexity="0" loc="130" ncloc="130" packages="4" files="9" classes="9"/>
+<coverage generated="1796171336521" clover="3.2.0">
+  <project timestamp="1796171336521" name="All files">
+    <metrics statements="143" coveredstatements="118" conditionals="48" coveredconditionals="44" methods="34" coveredmethods="29" elements="225" coveredelements="191" complexity="0" loc="143" ncloc="143" packages="5" files="10" classes="10"/>
     <package name="src">
-      <metrics statements="17" coveredstatements="3" conditionals="4" coveredconditionals="0" methods="1" coveredmethods="1"/>
-      <file name="InfrastructureError.ts" path="C:\Users\Julia\Documents\faculdade\testes\estoque\estoque-backend-turma-2026-2\src\InfrastructureError.ts">
+      <metrics statements="15" coveredstatements="3" conditionals="2" coveredconditionals="0" methods="3" coveredmethods="1"/>
+      <file name="InfrastructureError.ts" path="/home/vinicius/testes_automatizados/estoque-backend-turma-2026-2/src/InfrastructureError.ts">
         <metrics statements="3" coveredstatements="3" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
-        <line num="1" count="3" type="stmt"/>
-        <line num="3" count="11" type="stmt"/>
-        <line num="4" count="11" type="stmt"/>
+        <line num="1" count="4" type="stmt"/>
+        <line num="3" count="12" type="stmt"/>
+        <line num="4" count="12" type="stmt"/>
       </file>
-      <file name="index.ts" path="C:\Users\Julia\Documents\faculdade\testes\estoque\estoque-backend-turma-2026-2\src\index.ts">
-        <metrics statements="14" coveredstatements="0" conditionals="4" coveredconditionals="0" methods="0" coveredmethods="0"/>
+      <file name="index.ts" path="/home/vinicius/testes_automatizados/estoque-backend-turma-2026-2/src/index.ts">
+        <metrics statements="12" coveredstatements="0" conditionals="2" coveredconditionals="0" methods="2" coveredmethods="0"/>
         <line num="7" count="0" type="stmt"/>
-        <line num="8" count="0" type="stmt"/>
         <line num="9" count="0" type="stmt"/>
+        <line num="10" count="0" type="stmt"/>
         <line num="11" count="0" type="stmt"/>
         <line num="12" count="0" type="stmt"/>
         <line num="14" count="0" type="stmt"/>
-        <line num="16" count="0" type="cond" truecount="0" falsecount="2"/>
-        <line num="17" count="0" type="stmt"/>
-        <line num="18" count="0" type="cond" truecount="0" falsecount="2"/>
-        <line num="19" count="0" type="stmt"/>
+        <line num="15" count="0" type="stmt"/>
+        <line num="18" count="0" type="stmt"/>
+        <line num="19" count="0" type="cond" truecount="0" falsecount="2"/>
+        <line num="20" count="0" type="stmt"/>
         <line num="21" count="0" type="stmt"/>
-        <line num="22" count="0" type="stmt"/>
         <line num="23" count="0" type="stmt"/>
-        <line num="24" count="0" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.controllers">
+      <metrics statements="15" coveredstatements="15" conditionals="6" coveredconditionals="6" methods="2" coveredmethods="2"/>
+      <file name="CreateProductController.ts" path="/home/vinicius/testes_automatizados/estoque-backend-turma-2026-2/src/controllers/CreateProductController.ts">
+        <metrics statements="15" coveredstatements="15" conditionals="6" coveredconditionals="6" methods="2" coveredmethods="2"/>
+        <line num="3" count="1" type="stmt"/>
+        <line num="5" count="1" type="stmt"/>
+        <line num="10" count="4" type="stmt"/>
+        <line num="14" count="4" type="cond" truecount="2" falsecount="0"/>
+        <line num="15" count="1" type="stmt"/>
+        <line num="16" count="1" type="stmt"/>
+        <line num="19" count="3" type="stmt"/>
+        <line num="21" count="3" type="stmt"/>
+        <line num="23" count="3" type="cond" truecount="2" falsecount="0"/>
+        <line num="24" count="1" type="stmt"/>
+        <line num="25" count="1" type="stmt"/>
+        <line num="28" count="2" type="cond" truecount="2" falsecount="0"/>
+        <line num="29" count="1" type="stmt"/>
+        <line num="30" count="1" type="stmt"/>
+        <line num="33" count="1" type="stmt"/>
       </file>
     </package>
     <package name="src.entities">
       <metrics statements="44" coveredstatements="44" conditionals="20" coveredconditionals="20" methods="17" coveredmethods="17"/>
-      <file name="Product.ts" path="C:\Users\Julia\Documents\faculdade\testes\estoque\estoque-backend-turma-2026-2\src\entities\Product.ts">
+      <file name="Product.ts" path="/home/vinicius/testes_automatizados/estoque-backend-turma-2026-2/src/entities/Product.ts">
         <metrics statements="14" coveredstatements="14" conditionals="4" coveredconditionals="4" methods="6" coveredmethods="6"/>
         <line num="1" count="4" type="stmt"/>
         <line num="7" count="8" type="stmt"/>
@@ -47,7 +66,7 @@
         <line num="32" count="2" type="stmt"/>
         <line num="36" count="3" type="stmt"/>
       </file>
-      <file name="ProductInput.ts" path="C:\Users\Julia\Documents\faculdade\testes\estoque\estoque-backend-turma-2026-2\src\entities\ProductInput.ts">
+      <file name="ProductInput.ts" path="/home/vinicius/testes_automatizados/estoque-backend-turma-2026-2/src/entities/ProductInput.ts">
         <metrics statements="30" coveredstatements="30" conditionals="16" coveredconditionals="16" methods="11" coveredmethods="11"/>
         <line num="2" count="2" type="stmt"/>
         <line num="5" count="2" type="stmt"/>
@@ -83,7 +102,7 @@
     </package>
     <package name="src.repositories">
       <metrics statements="34" coveredstatements="21" conditionals="4" coveredconditionals="2" methods="8" coveredmethods="5"/>
-      <file name="ProductInputRepository.ts" path="C:\Users\Julia\Documents\faculdade\testes\estoque\estoque-backend-turma-2026-2\src\repositories\ProductInputRepository.ts">
+      <file name="ProductInputRepository.ts" path="/home/vinicius/testes_automatizados/estoque-backend-turma-2026-2/src/repositories/ProductInputRepository.ts">
         <metrics statements="13" coveredstatements="13" conditionals="2" coveredconditionals="2" methods="3" coveredmethods="3"/>
         <line num="1" count="1" type="stmt"/>
         <line num="2" count="1" type="stmt"/>
@@ -99,7 +118,7 @@
         <line num="37" count="4" type="stmt"/>
         <line num="40" count="3" type="stmt"/>
       </file>
-      <file name="ProductRepository.ts" path="C:\Users\Julia\Documents\faculdade\testes\estoque\estoque-backend-turma-2026-2\src\repositories\ProductRepository.ts">
+      <file name="ProductRepository.ts" path="/home/vinicius/testes_automatizados/estoque-backend-turma-2026-2/src/repositories/ProductRepository.ts">
         <metrics statements="13" coveredstatements="0" conditionals="2" coveredconditionals="0" methods="3" coveredmethods="0"/>
         <line num="16" count="0" type="stmt"/>
         <line num="20" count="0" type="stmt"/>
@@ -115,7 +134,7 @@
         <line num="37" count="0" type="stmt"/>
         <line num="39" count="0" type="stmt"/>
       </file>
-      <file name="SqliteConnection.ts" path="C:\Users\Julia\Documents\faculdade\testes\estoque\estoque-backend-turma-2026-2\src\repositories\SqliteConnection.ts">
+      <file name="SqliteConnection.ts" path="/home/vinicius/testes_automatizados/estoque-backend-turma-2026-2/src/repositories/SqliteConnection.ts">
         <metrics statements="8" coveredstatements="8" conditionals="0" coveredconditionals="0" methods="2" coveredmethods="2"/>
         <line num="1" count="1" type="stmt"/>
         <line num="2" count="1" type="stmt"/>
@@ -129,7 +148,7 @@
     </package>
     <package name="src.usecases">
       <metrics statements="35" coveredstatements="35" conditionals="16" coveredconditionals="16" methods="4" coveredmethods="4"/>
-      <file name="CreateProductInputUsecase.ts" path="C:\Users\Julia\Documents\faculdade\testes\estoque\estoque-backend-turma-2026-2\src\usecases\CreateProductInputUsecase.ts">
+      <file name="CreateProductInputUsecase.ts" path="/home/vinicius/testes_automatizados/estoque-backend-turma-2026-2/src/usecases/CreateProductInputUsecase.ts">
         <metrics statements="19" coveredstatements="19" conditionals="8" coveredconditionals="8" methods="2" coveredmethods="2"/>
         <line num="1" count="1" type="stmt"/>
         <line num="2" count="1" type="stmt"/>
@@ -151,24 +170,24 @@
         <line num="57" count="1" type="stmt"/>
         <line num="60" count="1" type="stmt"/>
       </file>
-      <file name="CreateProductUsecase.ts" path="C:\Users\Julia\Documents\faculdade\testes\estoque\estoque-backend-turma-2026-2\src\usecases\CreateProductUsecase.ts">
+      <file name="CreateProductUsecase.ts" path="/home/vinicius/testes_automatizados/estoque-backend-turma-2026-2/src/usecases/CreateProductUsecase.ts">
         <metrics statements="16" coveredstatements="16" conditionals="8" coveredconditionals="8" methods="2" coveredmethods="2"/>
         <line num="1" count="1" type="stmt"/>
         <line num="2" count="1" type="stmt"/>
-        <line num="11" count="1" type="stmt"/>
-        <line num="16" count="5" type="stmt"/>
+        <line num="15" count="1" type="stmt"/>
         <line num="20" count="5" type="stmt"/>
-        <line num="21" count="5" type="cond" truecount="2" falsecount="0"/>
-        <line num="22" count="1" type="stmt"/>
-        <line num="24" count="4" type="cond" truecount="2" falsecount="0"/>
-        <line num="25" count="1" type="stmt"/>
-        <line num="28" count="3" type="stmt"/>
-        <line num="30" count="3" type="cond" truecount="2" falsecount="0"/>
-        <line num="31" count="1" type="stmt"/>
-        <line num="34" count="2" type="stmt"/>
-        <line num="35" count="2" type="cond" truecount="2" falsecount="0"/>
-        <line num="36" count="1" type="stmt"/>
-        <line num="39" count="1" type="stmt"/>
+        <line num="24" count="5" type="stmt"/>
+        <line num="25" count="5" type="cond" truecount="2" falsecount="0"/>
+        <line num="26" count="1" type="stmt"/>
+        <line num="28" count="4" type="cond" truecount="2" falsecount="0"/>
+        <line num="29" count="1" type="stmt"/>
+        <line num="32" count="3" type="stmt"/>
+        <line num="34" count="3" type="cond" truecount="2" falsecount="0"/>
+        <line num="35" count="1" type="stmt"/>
+        <line num="38" count="2" type="stmt"/>
+        <line num="39" count="2" type="cond" truecount="2" falsecount="0"/>
+        <line num="40" count="1" type="stmt"/>
+        <line num="43" count="1" type="stmt"/>
       </file>
     </package>
   </project>

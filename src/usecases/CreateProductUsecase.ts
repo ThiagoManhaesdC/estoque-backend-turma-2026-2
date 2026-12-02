@@ -8,7 +8,11 @@ export interface CreateProductUsecaseOutput {
     quantityInStock: number;
 }
 
-export class CreateProductUsecase {
+export interface CreateProductUsecaseInterface {
+    execute(barcode: string, name: string): CreateProductUsecaseOutput | Error;
+}
+
+export class CreateProductUsecase implements CreateProductUsecaseInterface {
 
     private productRepository: ProductRepositoryInterface;
 
